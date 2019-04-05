@@ -16,7 +16,7 @@
     <td>No hubo</td>
     <td>No hubo</td>
     <td>Dofa se sale eventualmente de la pantalla porque su movimiento aún no está controlado. Hay un poco de flickering de las imágenes. Aún no es funcional.</td>
-     <td><a href="https://drive.google.com/open?id=1uX0f5lcQZJMoMg7Og1PeJaJVD9pfqa8z" target="_blank">link</a></td>
+     <td><a href="https://drive.google.com/open?id=1hjeQSacYy0FsLGTs8lyYlHYl3AtiqE74" target="_blank">link</a></td>
   </tr>
   <tr>
     <td>18/03/2019</td>
@@ -38,7 +38,7 @@ Acomodación de clases previamente existentes, por ejemplo: la clase “tubo” 
 Cambio del tipo de fondo que quede mejor de acuerdo a nuestro concepto del videojuego.
 </td>
     <td>A pesar de que las imágenes fueron cambiadas, se entrega una versión funcional, con el personaje principal adecuado al ambiente del juego, una plataforma, así como la implementación de enemigos (no funcionales). Él personaje principal tiene la primera habilidad de disparo funcionando correctamente, además de la representación de los sprites.</td>
-    <td><a href="https://drive.google.com/open?id=1uX0f5lcQZJMoMg7Og1PeJaJVD9pfqa8z" target="_blank">link</a></td>
+    <td><a href="https://drive.google.com/open?id=145FahiJBN0Yt5nFfOFWE-SaaVijO0-IE" target="_blank">link</a></td>
   </tr>
 
   <tr>
@@ -84,7 +84,7 @@ Implementación de patrón de diseño.
 </td>
     <td>Dofa se sale eventualmente de la pantalla porque su movimiento aún no está controlado. Hay un poco de flickering de las imágenes. Aún no es funcional.
 </td>
-    <td><a href="https://drive.google.com/open?id=1uX0f5lcQZJMoMg7Og1PeJaJVD9pfqa8z" target="_blank">link</a></td>
+    <td><a href="" target="_blank">link</a></td>
   </tr>
 
 </table> 
