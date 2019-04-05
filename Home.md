@@ -74,15 +74,27 @@ Proceso de implementación de paquetes
   <tr>
     <td>05/04/2019</td>
     <td>2.0</td>
-    <td>Cambio de nombre de clase.
-Implementación de patrón de diseño.
-</td>
-    <td>
+    <td>Cambio de sprites
+Cambio de nombre de clase.
+Implementación de patrón de diseño Singleton
+Implementación de patrón de diseño State
 
 </td>
     <td>
+En la clase dofa implementamos singleton
+ImageLoader y Assets cambió él fondo al metro
+Cambio en él personaje de Dofa
+
 </td>
-    <td>Dofa se sale eventualmente de la pantalla porque su movimiento aún no está controlado. Hay un poco de flickering de las imágenes. Aún no es funcional.
+    <td>
+Crear una sola y única  instancia de Dofa 
+Creación de estados para el personaje
+
+</td>
+    <td>Prototipo funcional. 
+Borrar comentarios del código de Mane.
+
+
 </td>
     <td><a href="" target="_blank">link</a></td>
   </tr>
