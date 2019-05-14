@@ -50,27 +50,7 @@ Cambio del tipo de fondo que quede mejor de acuerdo a nuestro concepto del video
     <td>Dofa se sale eventualmente de la pantalla porque su movimiento aún no está controlado. Hay un poco de flickering de las imágenes. Aún no es funcional.</td>
      <td><a href="https://drive.google.com/open?id=1uX0f5lcQZJMoMg7Og1PeJaJVD9pfqa8z" target="_blank">link</a></td>
   </tr>
-  <tr>
-    <td>26/03/2019</td>
-    <td>1.3</td>
-    <td>
-Cambio en el fondo
-Cambio de sprites
-Cambio de nombre de clase.
-Implementación de patrón de diseño.
-</td>
-    <td>Player() -> Se llama ahora Dofa()
-Se implementó Singleton
-Proceso de implementación de paquetes
-
-</td>
-    <td>Crear una sola instancia de la clase Dofa 
-</td>
-    <td>Dofa se sale eventualmente de la pantalla porque su movimiento aún no está controlado. Hay un poco de flickering de las imágenes. Aún no es funcional.
-</td>
-    <td><a href="https://drive.google.com/open?id=1uX0f5lcQZJMoMg7Og1PeJaJVD9pfqa8z" target="_blank">link</a></td>
-  </tr>
-
+ 
   <tr>
     <td>05/04/2019</td>
     <td>2.0</td>
