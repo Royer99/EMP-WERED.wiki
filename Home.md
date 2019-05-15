@@ -85,7 +85,7 @@ Borrar comentarios del código de Mane.
     <td>Implementación de dos niveles, ventana de inicio, controles, sprites dofa, ilustraciones de fondo listas, colisiones</td>
     <td>Ya es un juego funcional</td>
     <td>Ya es notable la estructura del juego. Tiene los elementos y patrones aprendidos.</td>
-     <td><a href="https://drive.google.com/open?id=1hjeQSacYy0FsLGTs8lyYlHYl3AtiqE74" target="_blank">link</a></td>
+     <td><a href="https://drive.google.com/open?id=1VnVa7S6mU-j_g2xvh9lf78oFZOt-dZZ2" target="_blank">link</a></td>
   </tr>
 
 </table> 
